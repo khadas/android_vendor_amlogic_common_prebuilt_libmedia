@@ -212,6 +212,7 @@ cc_prebuilt_library_shared {
         "libvideotunnel",
         "libamgralloc_ext",
         "libmediahal_videodec.system",
+        "libmediahal_dmabufmanage.system",
         "libmediaproxy_producer.system",
         "libmediaproxy_consumer.system",
         "libmediahal_mediametrics.system",
