@@ -219,34 +219,3 @@ cc_prebuilt_library_shared {
     ],
 
 }
-
-cc_prebuilt_library_shared {
-    name: "libwfd_hdcp_adaptor",
-    defaults: ["avenhancements_amnuplayer_go_defaults"],
-    check_elf_files: false,
-
-    arch: {
-        arm: {
-            srcs: ["lib/libwfd_hdcp_adaptor.so"],
-        },
-        arm64: {
-            srcs: ["lib64/libwfd_hdcp_adaptor.so"],
-        },
-    },
-    shared_libs: [
-        "libbinder",
-        "libutils",
-        "libcutils",
-        "liblog",
-        "libhidlbase",
-        "libhidlmemory",
-        "libhardware",
-        "android.hidl.memory@1.0",
-        "android.hidl.token@1.0-utils",
-        "libstagefright_foundation",
-        "libc++",
-        "libc",
-        "libm",
-        "libdl",
-    ],
-}
