@@ -213,6 +213,7 @@ cc_prebuilt_library_shared {
         "libamgralloc_ext",
         "libmediahal_videodec.system",
         "libmediahal_dmabufmanage.system",
+        "libmediahal_resman.system",
         "libmediaproxy_producer.system",
         "libmediaproxy_consumer.system",
         "libmediahal_mediametrics.system",
