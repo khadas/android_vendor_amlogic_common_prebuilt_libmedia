@@ -220,3 +220,32 @@ cc_prebuilt_library_shared {
     ],
 
 }
+
+cc_prebuilt_library_shared {
+    name: "libamwfd_source",
+    system_ext_specific: true,
+    defaults: ["avenhancements_amnuplayer_go_defaults"],
+    check_elf_files: false,
+
+    arch: {
+        arm: {
+            srcs: ["lib/libamwfd_source.so"],
+        },
+        arm64: {
+            srcs: ["lib64/libamwfd_source.so"],
+        },
+    },
+    shared_libs: [
+  "libbinder",
+        "libcutils",
+        "liblog",
+        "libmedia",
+        "libstagefright",
+        "libstagefright_foundation",
+        "libui",
+        "libgui",
+        "libutils",
+        "libmedia_omx",
+    ],
+}
+
