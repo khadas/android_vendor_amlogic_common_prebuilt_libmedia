@@ -19,6 +19,7 @@ bootstrap_go_package {
     pkgPath: "android/soong/vendor/amlogic/common/prebuilt/libmedia/drmplayer",
     deps: [
         "blueprint",
+        "blueprint-proptools",
         "blueprint-pathtools",
         "soong",
         "soong-android",
